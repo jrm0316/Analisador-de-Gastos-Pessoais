@@ -28,7 +28,7 @@ Tecnologias utilizadas
 
 Como executar o projeto
 1. Clone o repositório
-  git clone https://github.com/jrm0316/nome-do-repositorio.git
+  git clone https://github.com/jrm0316/Analisador-de-Gastos-Pessoais.git
   cd nome-do-repositorio
 
 2. Crie e ative um ambiente virtual (opcional, mas recomendado)
